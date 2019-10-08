@@ -1,17 +1,17 @@
 # Backend
 
-Ne contient que des données et n'est en charge d'aucune logique autre que de la création automatique de certaines entités de la BDD (`City`, `Area`, `Country`) en fonction des données des champs `city`, `area`, `country` envoyées lors de la première utilisation de l'app par l'utilisateur et si les entités correspondantes à ces champs n'existent pas encore.
-
-Pour pouvoir tester correctement le projet, il serait interessant (nécessaire) de la déployer sur un serveur externe à la HE-Arc pour permettre aux Smartphones de contacter le serveur. Github For Education met à disposition 50$ de crédit Digital Ocean ainsi que plusieurs registrar pour des noms de domaines (1 an gratuit). 
+Ne contient que des données et n'est en charge d'aucune logique autre que de la création automatique de certaines entités de la BDD (`City`,`Country`) en fonction des données des champs `city`, `country` envoyées lors de la première utilisation de l'app par l'utilisateur et si les entités correspondantes à ces champs n'existent pas encore. 
 
 ### Technologies
+* Docker
+* Nginx
+* Mysql
 * Laravel
-* Apache
 
 ### Objectifs principaux
 
-* API REST exposant des données à l'usage de l'application mobile et du site web
-* Centralise les données des utilisateurs de l'application
+* API REST exposant des données à l'usage de l'application mobile et du site web.
+* Centralise les données (anonymées) des utilisateurs de l'application Android.
 * Authentification simple (pas d'utilisation d'Auth0) mais sécurisée avec JWT pour les utilisateurs de l'application Android.
 
 
