@@ -16,6 +16,32 @@ CONTAINER ID        IMAGE                  COMMAND                  CREATED     
 afc0fbfc2c64        mysql:5.7.22           "docker-entrypoint.s…"   8 minutes ago       Up 4 minutes        0.0.0.0:3306->3306/tcp                       db
 ```
 
+## Commandes utiles
+
+* `systemctl start docker`: docker daemon
+* `systemctl enable docker`: docker daemon (permanent)
+* `docker-compose up --build`: build les services
+* `docker-compose up`: démarre les services
+* `docker-compose build --no-cache`: réinitialise les services
+* `docker-compose stop`: met les services en stand-by
+* `docker-compose down`: coupe les services
+* `docker-compose exec nom--du-service command-à-executer`: execute la commande dans le service
+  * `docker-compose exec nom--du-service /bin/bash`: ouvre un terminal dans le service
+* `docker image rm $(docker images -a -q)`: force la suppression de toutes les images
+
+* `docker images ls`: affiche les images
+* `docker image rm id-de-l-image`: efface l'image
+* `docker image rm --force id-de-l-image`: force
+* `docker image rm $(docker images -a -q)`: supprime en masse
+* `docker container ls`: affiche les containers actifs
+* `docker volume ls`: affiche les volumes locaux
+* `docker volume rm nom-du-volume`: supprime le volume
+
+## Portainer
+
+UI pour le management des containers
+* `docker run -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer`: run portainer
+
 ## En vrac
 
 * Tinker + PsySH: `docker-compose exec app php artisan tinker`
