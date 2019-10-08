@@ -1,7 +1,7 @@
 # Dockerization du backend
 
 * [fil rouge](https://www.digitalocean.com/community/tutorials/how-to-set-up-laravel-nginx-and-mysql-with-docker-compose)
-* Ajouter dans le Dockerfile **avant** curl `nano \`
+* Ajouter dans le Dockerfile **avant** la ligne "curl",  `nano \`
 * Changer les mapping de ports dans le docker-compose:
   * Nginx Service: 80:80 devient 8080:80
 * S'assurer qu'on a pas déjà un services qui écoute localement sur le port 3306
