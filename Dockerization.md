@@ -28,7 +28,6 @@ afc0fbfc2c64        mysql:5.7.22           "docker-entrypoint.s…"   8 minutes 
 * `docker-compose exec nom--du-service command-à-executer`: execute la commande dans le service
   * `docker-compose exec nom--du-service /bin/bash`: ouvre un terminal dans le service
 * `docker image rm $(docker images -a -q)`: force la suppression de toutes les images
-
 * `docker images ls`: affiche les images
 * `docker image rm id-de-l-image`: efface l'image
 * `docker image rm --force id-de-l-image`: force
