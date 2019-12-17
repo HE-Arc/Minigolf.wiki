@@ -120,6 +120,6 @@ server {
 ```
 
 #### Tools
-`sudo service nginx stop` : Stop le server NGinX
-`sudo service nginx start` : Démarre le server NGinX
-`sudo service nginx restart` : Redémarre le server NGinX
+`sudo service nginx stop` : Stop le server NGinX  
+`sudo service nginx start` : Démarre le server NGinX  
+`sudo service nginx restart` : Redémarre le server NGinX  
