@@ -2,7 +2,7 @@
 ### Connexion
 `ssh poweruser@srvz-webapp.he-arc.ch -p 2201`
 ### Clonage de la branch dev dans ~/www/html
-`git clone --single-branch --branch deploy https://github.com/HE-Arc/Minigolf.git `
+`git clone --single-branch --branch dev https://github.com/HE-Arc/Minigolf.git `
 ## Frontend
 
 *~/www/html/Minigolf/Frontend*
