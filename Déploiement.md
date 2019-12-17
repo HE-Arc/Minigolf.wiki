@@ -18,7 +18,8 @@ Installer les dépendances de packages : `npm install`
 Créez votre application avec webpack et minifiez les JS & CSS : `npm run build` qui va en fond lancer `nuxt build`  
 
 ### PM2
-PM2 est un gestionnaire de processus pour le moteur d’exécution JavaScript Node.js.  
+PM2 est un gestionnaire de processus pour le moteur d’exécution JavaScript Node.js.
+
 PM2 va nous permettre de lancer nuxt en fond et va s'assurer qu'il soit diponible.
 
 #### Installation
