@@ -14,8 +14,8 @@ MAPS_API=AIzaSyDHteX2ozIbX_Yc_ovhbzN_ehRrS6nGIpY
 API_HOST=https://swiped.srvz-webapp.he-arc.ch/api/
 ```
 ### Installation avec NPM
-* Installer les dépendances de packages : `npm install`
-* Créez votre application avec webpack et minifiez les JS & CSS : `npm run build` qui va en fond lancer `nuxt build`
+Installer les dépendances de packages : `npm install`  
+Créez votre application avec webpack et minifiez les JS & CSS : `npm run build` qui va en fond lancer `nuxt build`  
 
 ### PM2
 PM2 est un gestionnaire de processus pour le moteur d’exécution JavaScript Node.js.  
