@@ -30,6 +30,7 @@ Lancer `npm run start` avec npm : `pm2 start npm -- start`
 
 #### Tools
 `pm2 ls` : Liste les processus
+
 `pm2 delete [pid]` : Supprime le processus qui correspon au pid
 
 ## Backend
